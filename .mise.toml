@@ -1,0 +1,4 @@
+[tools]
+python = "3.12"
+lua = "5.4"
+node = "20"
